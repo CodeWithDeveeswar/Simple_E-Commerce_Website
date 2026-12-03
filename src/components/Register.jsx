@@ -1,6 +1,6 @@
 import { useState } from "react";
 import * as yup from "yup";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const userSchema = yup.object({
   name: yup
@@ -46,6 +46,7 @@ function Register() {
 
   const [error, setError] = useState({});
   const [success, setSuccess] = useState("");
+  const navigate = useNavigate();
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -59,6 +60,7 @@ function Register() {
 
       setError({});
       setSuccess("Registration Successful");
+      navigate("/");
     } catch (error) {
       const newErrors = {};
 
@@ -158,7 +160,7 @@ function Register() {
 
           <p className="text-center text-sm text-gray-600 mt-3">
             Already have an account?
-            <Link to="/login  " className="ml-1 font-semibold text-black">
+            <Link to="/" className="ml-1 font-semibold text-black">
               Log in
             </Link>
           </p>
