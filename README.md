@@ -20,6 +20,7 @@ A Simple E-Commerce Website built using React JS.
 - Category Filtering
 - Pagination
 - Price Range Filter using Range Slider
+- Navigate Between Pages using useNavigate()
 
 ## 🎥 YouTube Playlist
 
