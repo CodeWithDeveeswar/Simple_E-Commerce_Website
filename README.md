@@ -47,4 +47,4 @@ json-server --watch db.json --port 5000
 
 ## 🎥 YouTube Playlist
 
-[![YouTube Playlist](https://img.shields.io/badge/YouTube-Watch%20Playlist-red?logo=youtube)](YOUR_PLAYLIST_URL)
+[![Watch Tutorial](https://img.shields.io/badge/YouTube-Watch%20Playlist-red?logo=youtube)](https://youtube.com/playlist?list=PLQkYOs8BjvCM&si=GGy5GYuU5XrWdorO)
