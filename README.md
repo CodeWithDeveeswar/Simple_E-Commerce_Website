@@ -25,7 +25,7 @@ A Simple E-Commerce Website built using React JS.
 - API Request & Response Handling using Axios
 - Store Order Details in db.json using JSON Server (Fake Backend)
 
-## 🚀 How to Run
+## 🚀 Run the Project
 
 **Install Dependencies**
 
