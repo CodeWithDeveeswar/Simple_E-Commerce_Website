@@ -25,6 +25,26 @@ A Simple E-Commerce Website built using React JS.
 - API Request & Response Handling using Axios
 - Store Order Details in db.json using JSON Server (Fake Backend)
 
+## 🚀 How to Run
+
+**Install Dependencies**
+
+```bash
+npm install
+```
+
+**Terminal 1: Frontend (React JS)**
+
+```bash
+npm run dev
+```
+
+**Terminal 2: Backend (JSON Server)**
+
+```bash
+json-server --watch db.json --port 5000
+```
+
 ## 🎥 YouTube Playlist
 
-[![Watch Tutorial](https://img.shields.io/badge/YouTube-Watch%20Playlist-red?logo=youtube)](https://youtube.com/playlist?list=PLQkYOs8BjvCM&si=GGy5GYuU5XrWdorO)
+[![YouTube Playlist](https://img.shields.io/badge/YouTube-Watch%20Playlist-red?logo=youtube)](YOUR_PLAYLIST_URL)
