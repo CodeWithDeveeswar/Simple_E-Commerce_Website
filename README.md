@@ -21,6 +21,9 @@ A Simple E-Commerce Website built using React JS.
 - Pagination
 - Price Range Filter using Range Slider
 - Page Navigation using useNavigate()
+- Asynchronous JavaScript Programming using Async/Await
+- API Request & Response Handling using Axios
+- Store Order Details in db.json using JSON Server (Fake Backend)
 
 ## 🎥 YouTube Playlist
 
