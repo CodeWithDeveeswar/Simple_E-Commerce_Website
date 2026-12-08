@@ -2,44 +2,8 @@
   "orders": [
     {
       "name": "Devesh",
-      "phone": "7894561230",
-      "address": "demo@gmail.com",
-      "cart": [
-        {
-          "id": 1,
-          "name": "iPhone 16",
-          "price": 90500,
-          "img": "/iPhone.png",
-          "description": "Powerful iPhone with A18 chip, 48MP camera, and Camera Control.",
-          "category": "Phone",
-          "quantity": 1
-        },
-        {
-          "id": 2,
-          "name": "Titan Quartz Analog 1712YM02",
-          "price": 2545,
-          "img": "/watch.png",
-          "description": "Classic Titan watch with elegant design for everyday wear.",
-          "category": "Watch",
-          "quantity": 2
-        },
-        {
-          "id": 3,
-          "name": "HP Pavilion 14-ep0068TU",
-          "price": 55990,
-          "img": "/laptop.png",
-          "description": "Reliable HP laptop for work, study, entertainment, and daily use.",
-          "category": "Laptop",
-          "quantity": 3
-        }
-      ],
-      "total": 263560,
-      "id": "N6AjdGMoygk"
-    },
-    {
-      "name": "Akilan",
-      "phone": "3216549870",
-      "address": "akilan@gmail.com",
+      "phone": "9876543210",
+      "address": "devesh@gmail.com",
       "cart": [
         {
           "id": 5,
@@ -70,7 +34,7 @@
         }
       ],
       "total": 202984,
-      "id": "exgoGr8szNc"
+      "id": "0RiQN4M-DdU"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
