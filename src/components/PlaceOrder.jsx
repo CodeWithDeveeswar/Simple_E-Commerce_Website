@@ -1,18 +1,28 @@
 import { useState } from "react";
 import { useLocation } from "react-router-dom";
+import axios from "axios";
 
 function PlaceOrder() {
   const location = useLocation();
-  const { cart, total } = location.state;
+  const { cart = [], total = 0 } = location.state;
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [address, setAddress] = useState("");
   const [showPopup, setShowPopup] = useState(false);
 
-  const confirmOrder = (e) => {
+  const confirmOrder = async (e) => {
     e.preventDefault();
-    setShowPopup(true);
+
+    const orderDetails = { name, phone, address, cart, total };
+
+    try {
+      await axios.post("http://localhost:5000/orders", orderDetails);
+      setShowPopup(true);
+    } catch (error) {
+      console.log(error);
+      alert("Something went wrong");
+    }
   };
 
   return (
