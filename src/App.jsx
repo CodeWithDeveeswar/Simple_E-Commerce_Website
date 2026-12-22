@@ -7,6 +7,7 @@ import ProductDetails from "./components/ProductDetails";
 import PlaceOrder from "./components/PlaceOrder";
 import Register from "./components/Register";
 import Login from "./components/Login";
+import ReactHookForm from "./components/ReactHookForm";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -35,6 +36,8 @@ function App() {
           <Route path="/product-details/:id" element={<ProductDetails />} />
 
           <Route path="/place-order" element={<PlaceOrder />} />
+
+          <Route path="/ReactHookForm" element={<ReactHookForm />} />
         </Routes>
       </BrowserRouter>
     </div>

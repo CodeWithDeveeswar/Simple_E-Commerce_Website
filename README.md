@@ -24,6 +24,7 @@ A Simple E-Commerce Website built using React JS.
 - Asynchronous JavaScript Programming using Async/Await
 - API Request & Response Handling using Axios
 - Store Order Details in db.json using JSON Server (Fake Backend)
+- React Hook Form
 
 ## 🚀 Run the Project
 
