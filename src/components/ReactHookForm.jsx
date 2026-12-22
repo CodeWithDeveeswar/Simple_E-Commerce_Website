@@ -36,7 +36,7 @@ function ReactHookForm() {
           {...register("email", {
             required: "Email is required",
             pattern: {
-              value: /^[a-z]+@[a-z]{3,5}.[a-z]{2,4}$/,
+              value: /^[a-z.a-z]+@[a-z]{3,5}.[a-z]{2,4}$/,
               message: "Enter a valid email address",
             },
           })}
